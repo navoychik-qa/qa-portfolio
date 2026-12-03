@@ -92,7 +92,7 @@ DevTools, API, Jira. Имею практический опыт тестиров
 - [Баг-репорт](./02-api-testing/bug-reports/bug-403-api.md)
 - [Тест-кейсы (3)](./02-api-testing/test-cases/)
 
-### 3. Практика API-тестирования: Swagger Petstore (Учебный кейс)
+### 3. Практика API-тестирования: Swagger Petstore 
 
 Отработка базовых навыков работы с API, методами POST/PUT и переменными в Postman. Решение проблемы доступа к публичному API через локальный запуск в Docker.
 
