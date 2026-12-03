@@ -26,7 +26,7 @@
 **Решение:** Был развернут локальный Docker-контейнер с Petstore API. Это позволило успешно выполнить все запросы без использования VPN.
 
 ## 📸 Артефакты
-*   [Коллекция Postman] [petstore_practice_collection.json](https://github.com/user-attachments/files/35788959/petstore_practice_collection.json)
+* [petstore_practice_collection.json](https://github.com/user-attachments/files/35788959/petstore_practice_collection.json)
 {
   "info": {
     "_postman_id": "88d604f6-6159-4b62-a72b-f229c802e3a6",
