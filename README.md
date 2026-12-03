@@ -49,7 +49,7 @@ DevTools, API, Jira. Имею практический опыт тестиров
 
 ### 1. [Тестирование панели управления Telegram-ботом](./01-kabanya-panel/)
 
-Практическое тестирование реального проекта `panel.kabanya.ru` — веб-панели 
+Практическое тестирование реального проекта `panel.kabanya.ru` - веб-панели 
 для управления Telegram-ботом модерации чатов и каналов.
 
 **Найденные баги — все исправлены и верифицированы:**
@@ -85,12 +85,26 @@ DevTools, API, Jira. Имею практический опыт тестиров
 | GET | `/api/config/9999999` | Несуществующий ID | ✅ 404 |
 
 **Найден баг:**
-- [BUG-API-001: 403 Forbidden при запросе `/api/admin/users`](./02-api-testing/bug-reports/bug-403-api.md) — 🔴 Critical, ✅ Исправлен
+- [BUG-API-001: 403 Forbidden при запросе `/api/admin/users`](./02-api-testing/bug-reports/bug-403-api.md) - 🔴 Critical, ✅ Исправлен
 
 **Артефакты:**
 - [Коллекция Postman](./02-api-testing/kabanya-panel-api.postman_collection.json)
 - [Баг-репорт](./02-api-testing/bug-reports/bug-403-api.md)
 - [Тест-кейсы (3)](./02-api-testing/test-cases/)
+
+### 3. Практика API-тестирования: Swagger Petstore (Учебный кейс)
+
+Отработка базовых навыков работы с API, методами POST/PUT и переменными в Postman. Решение проблемы доступа к публичному API через локальный запуск в Docker.
+
+**Что сделано:**
+*   Создание и использование переменных коллекции (`pm.collectionVariables.set`).
+*   Создание (POST) и обновление (PUT) сущности "Питомец" с ID 111.
+*   Настройка локального окружения через Docker для обхода ошибки 403 Forbidden.
+
+**Артефакты:**
+*   Коллекция Postman
+*   Скриншоты
+*   [Ссылка на папку с кейсом](./02-api-testing/petstore-practice)
 
 ---
 
