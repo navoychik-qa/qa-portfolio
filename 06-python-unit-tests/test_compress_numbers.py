@@ -1,7 +1,3 @@
-
-#### Файл 2: `06-python-unit-tests/test_compress_numbers.py`
-А это уже сам код (файл с расширением `.py`):
-
 ```python
 import pytest
 
