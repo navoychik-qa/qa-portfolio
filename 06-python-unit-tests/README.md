@@ -6,10 +6,6 @@
 ```bash
 pytest -v
 
-
-### 2. Создай файл `06-python-unit-tests/test_compress_numbers.py`
-И вставь туда код (без описания в комментариях, как ты просил):
-
 ```python
 import pytest
 
